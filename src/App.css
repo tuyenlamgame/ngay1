@@ -1,6 +1,6 @@
 .student-list-main {
   padding: 40px 24px 56px;
-  max-width: 720px;
+  max-width: 960px;
   width: 100%;
   margin: 0 auto;
   text-align: left;
@@ -10,14 +10,20 @@
 .student-list-main h1 {
   font-size: 36px;
   letter-spacing: -0.8px;
-  margin: 0 0 24px;
+  margin: 0 0 28px;
   text-align: center;
 }
 
 .card-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .card-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .card {
