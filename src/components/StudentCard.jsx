@@ -6,15 +6,18 @@ function StudentCard(props) {
       <h2>{props.name}</h2>
 
       <p>
-        <strong>Ngành:</strong> {props.major}
+        <strong>Ngành:</strong>
+        {props.major}
       </p>
 
       <p>
-        <strong>Email:</strong> {props.email}
+        <strong>Email:</strong>
+        {props.email}
       </p>
 
       <p>
-        <strong>SĐT:</strong> {props.phone}
+        <strong>SĐT:</strong>
+        {props.phone}
       </p>
     </div>
   );
